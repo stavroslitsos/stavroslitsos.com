@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "layout_version": 3,
+  "layout_version": 4,
   "project_name": "stavroslitsos.com",
   "setup_on_new_machine": true,
   "tasks": [
@@ -8,11 +8,6 @@
       "title": "stavroslitsos.com – Nettside og publisering",
       "purpose": "Utvikling, fagartikler, bilder, kvalitetssikring og publisering av stavroslitsos.com.",
       "initial_prompt": "Les AGENTS.md og README.md i sin helhet før du begynner. Les ARTICLE_RULES.md før artikkelarbeid og IMAGE_RULES.md før bildearbeid. Kontroller Git-status og hent siste versjon før endringer. Følg publiseringskøen og statusen i README.md, og commit og push automatisk etter ferdig og kontrollert arbeid."
-    },
-    {
-      "title": "House of Health - Side, App, Konsept",
-      "purpose": "Samlet arbeid med HouseOfHealth.no i Squarespace, den interne App-HoH-personalappen og House of Health sitt corporate-konsept.",
-      "initial_prompt": "Dette er den faste oppgaven House of Health - Side, App, Konsept under prosjektet stavroslitsos.com. Den autoritative Git-kilden er det private repositoryet ~/Codex Projects/App-HoH; selve HouseOfHealth.no ligger i Squarespace, ikke som nettsidekilde i Git. Kontroller Git-status og hent siste sikre main før arbeid. Les App-HoH/AGENTS.md, README.md, PROJECT_STATUS.md og UNDERCHATTER.md. Ved arbeid med hovednettsiden les underchatter/houseofhealth-no.md; ved apparbeid les PLAN.md og REFERANSE-ANALYSE.md; ved konseptsiden les corporate-concept/README.md og CONTENT_NOTES.md. Lag alltid et ulagret utkast og få Stavros sin godkjenning før en Squarespace-endring lagres eller publiseres. Behold kildefilene i App-HoH og oppdater relevant status og underchatkontekst der. Ved opprettelsen av denne faste oppgaven: bekreft kort at konteksten er lest, men ikke endre filer, Squarespace eller publisering før Stavros gir et konkret oppdrag."
     },
     {
       "title": "Nordlys Webstudio",
