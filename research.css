@@ -1,3 +1,5 @@
 .research-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:3rem;align-items:start}.research-profiles{padding:1.5rem;border:1px solid #dce5ed;border-radius:12px;background:#f4f8fb}.research-profiles h2{font-size:1.2rem}.research-profiles ul{padding-left:1.2rem;line-height:2}.research-profiles a{text-decoration:underline;text-underline-offset:3px}.research-list{padding-top:0}.research-list .section-inner{max-width:980px}.research-list h2{margin:2.5rem 0 1.5rem}.publication{padding:1.5rem 0 2rem;border-bottom:1px solid #dce5ed;scroll-margin-top:110px}.publication h3{font-size:clamp(1.2rem,2vw,1.55rem);line-height:1.4;overflow-wrap:anywhere}.publication p{margin:1rem 0}.publication-authors{font-weight:600}.research-note{font-size:.9rem;margin-top:2rem;color:#536477}.publication .text-link{overflow-wrap:anywhere}@media(max-width:760px){.research-layout{grid-template-columns:1fr;gap:1.5rem}}
 
 .research-layout p{line-height:1.75;margin:0 0 1rem}.research-layout .lede{font-size:1.25rem;font-weight:600}.publication p{line-height:1.75}.research-note{line-height:1.7}
+
+#acknowledgements{scroll-margin-top:110px}

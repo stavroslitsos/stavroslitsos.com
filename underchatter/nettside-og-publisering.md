@@ -23,3 +23,5 @@
 
 
 30.12.2026: Brukeren bestilte optimalisering for navnesøk på norsk og engelsk. Egen forsknings-/publikasjonsoversikt, internlenker, forskeridentitet, språkmetadata og sitemap er kontrollert. Løpende leveranse- og publiseringsstatus står i README. Ikke lov bestemte Google-plasseringer, og ikke publiser private CV-/Dropbox-kilder.
+
+30.12.2026: Etter brukerens presisering er takksigelser og forskningsbidrag skilt ut som egen seksjon på begge forskningssidene. Fem forfatterarbeider beholdes; fire takksigelsesarbeider vises med dokumentert rolle. Se README for løpende publiseringsstatus.

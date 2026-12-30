@@ -173,6 +173,14 @@ slik at en ny økt eller maskin følger samme standard uten ny forklaring.
 
 **Sist oppdatert: 2026-12-30**
 
+**Takksigelser kontrollert 30.12.2026:** Egen seksjon på begge forskningssider
+omtaler dokumenterte bidrag i Eriksruds ph.d.-avhandling (2019), PLOS ONE
+(2018), Current Issues in Sport Science (2019) og Frontiers in Psychology
+(2019). Dokumentene er lest i brukerens Dropbox; PLOS og Frontiers er også
+kontrollert mot utgiver. Avhandlingen takker for prosjektbidrag, mens de tre
+artiklene bekrefter datainnsamling. Det er fire omtalte bidrag, adskilt fra de
+fem forfatterarbeidene. De skal ikke telles som nye forfatterpublikasjoner.
+
 **Forskningsprofil og søkbarhet 30.12.2026:** Etter uttrykkelig bestilling er
 `forskning-publikasjoner.html` og `en/research-publications.html` opprettet
 med fem dokumenterte arbeider: to tidsskriftartikler, to konferansebidrag og
