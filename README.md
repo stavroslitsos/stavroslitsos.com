@@ -186,8 +186,9 @@ CollectionPage/ItemList og bibliografiske data. WebSite-identitet er lagt til
 på forsidene, og sitemap har begge URL-er. CSS er versjonert til v8 på alle
 sider; forskningslayouten har eget research.css. Norsk/engelsk, språkbytte,
 mobilmeny og bredder 390/1024 er kontrollert. Skjulte artikkelutkast beholder
-noindex og køplassering; ingen nyhetsbrev er sendt. Publisering skjer med
-kontrollert push til main. Ingen bestemt Google-plassering eller ferdig
+noindex og køplassering; ingen nyhetsbrev er sendt. Publisert fra main i commit `4479e18`; GitHub Pages-utrulling
+`52690089639` fullført. Begge offentlige språkversjoner, språkbytte,
+forsidelenke, sitemap og stilfiler er kontrollert live med HTTP 200. Ingen bestemt Google-plassering eller ferdig
 indeksering påstås; Search Console er ikke brukt i denne økten.
 
 
