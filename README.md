@@ -179,7 +179,9 @@ omtaler dokumenterte bidrag i Eriksruds ph.d.-avhandling (2019), PLOS ONE
 (2019). Dokumentene er lest i brukerens Dropbox; PLOS og Frontiers er også
 kontrollert mot utgiver. Avhandlingen takker for prosjektbidrag, mens de tre
 artiklene bekrefter datainnsamling. Det er fire omtalte bidrag, adskilt fra de
-fem forfatterarbeidene. De skal ikke telles som nye forfatterpublikasjoner.
+fem forfatterarbeidene. De skal ikke telles som nye forfatterpublikasjoner. Publisert i commit
+`6ae1139`, Pages-kjøring `52691504297` fullført; begge språkversjoner er
+kontrollert live med HTTP 200 og fire takksigelsesbidrag hver.
 
 **Forskningsprofil og søkbarhet 30.12.2026:** Etter uttrykkelig bestilling er
 `forskning-publikasjoner.html` og `en/research-publications.html` opprettet
