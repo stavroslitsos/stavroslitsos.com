@@ -20,3 +20,6 @@
 - **Neste steg:** PRP-publisering og utsending er fullført. Ikke send kampanjen
   på nytt. Følg README ved neste uttrykkelig bestilte publisering.
 - **Dato:** 2026-11-22.
+
+
+30.12.2026: Brukeren bestilte optimalisering for navnesøk på norsk og engelsk. Egen forsknings-/publikasjonsoversikt, internlenker, forskeridentitet, språkmetadata og sitemap er kontrollert. Løpende leveranse- og publiseringsstatus står i README. Ikke lov bestemte Google-plasseringer, og ikke publiser private CV-/Dropbox-kilder.

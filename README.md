@@ -171,7 +171,25 @@ slik at en ny økt eller maskin følger samme standard uten ny forklaring.
 
 ## Status – hvor arbeidet ble stoppet sist
 
-**Sist oppdatert: 2026-11-22**
+**Sist oppdatert: 2026-12-30**
+
+**Forskningsprofil og søkbarhet 30.12.2026:** Etter uttrykkelig bestilling er
+`forskning-publikasjoner.html` og `en/research-publications.html` opprettet
+med fem dokumenterte arbeider: to tidsskriftartikler, to konferansebidrag og
+masteroppgaven fra 2016. Bibliografi og publikasjonstyper er avstemt mot det
+kontrollerte registeret i Work-automation; ingen privat Dropbox-lenke eller
+CV er publisert. DOI, permanent NVA-lenke, Google Scholar, ORCID, Peeref og
+LinkedIn er lenket synlig. Forside, biografi og Faglig har nye innganger;
+meny/footer og Person-identitet er oppdatert gjennom nettsiden. Begge sider
+har egne titler/beskrivelser, canonical, gjensidige hreflang-lenker,
+CollectionPage/ItemList og bibliografiske data. WebSite-identitet er lagt til
+på forsidene, og sitemap har begge URL-er. CSS er versjonert til v8 på alle
+sider; forskningslayouten har eget research.css. Norsk/engelsk, språkbytte,
+mobilmeny og bredder 390/1024 er kontrollert. Skjulte artikkelutkast beholder
+noindex og køplassering; ingen nyhetsbrev er sendt. Publisering skjer med
+kontrollert push til main. Ingen bestemt Google-plassering eller ferdig
+indeksering påstås; Search Console er ikke brukt i denne økten.
+
 
 **PRP-nyhetsbrev fullført 2026-11-22:** MailerLite ble åpnet gjennom den
 lokale Chrome-utvidelsen etter at brukeren installerte/aktiverte den. Før
